@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+*.pyc
+
+build/
+dist/
+*.spec
+
+ffmpeg.exe
+*.mp3
+*.wav
+*.zip
+*.rar
+edge_voices_cache.json
+_tts_temp_gui/
+_textlabs_smoke_test/
